@@ -1,12 +1,23 @@
 {
   "name": "ai-video-generation-app",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A comprehensive Next.js application for generating high-quality AI videos with multiple providers",
   "private": false,
   "license": "MIT",
   "type": "module",
   "packageManager": "bun@1.4.0",
-  "keywords": ["ai", "video", "generation", "nextjs", "veo", "runway", "kling", "seedance", "wan", "luma"],
+  "keywords": [
+    "ai",
+    "video",
+    "generation",
+    "nextjs",
+    "veo",
+    "runway",
+    "kling",
+    "seedance",
+    "wan",
+    "luma"
+  ],
   "author": "Thomas Scheiber",
   "repository": {
     "type": "git",
@@ -20,22 +31,22 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "better-auth": "^1.7.21",
-    "next": "^16.4.6",
+    "better-auth": "^1.7.31",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.7",
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@typescript-eslint/eslint-plugin": "^8.72.2",
-    "@typescript-eslint/parser": "^8.72.2",
-    "autoprefixer": "^10.6.2",
-    "eslint": "^10.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.17.0",
     "eslint-config-next": "16.4.6",
-    "postcss": "^8.5.32",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   }
